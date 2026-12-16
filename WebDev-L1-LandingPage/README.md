@@ -30,7 +30,7 @@ WebDev-L1-LandingPage/
 ├── README.md
 │
 └── images/
-    ├── vanilla.jpg
+    ├── Vanilla.jpg
     ├── Floral Bliss.jpeg
     └── Rose Elegance.jpeg
 ```
